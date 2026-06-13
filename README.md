@@ -10,7 +10,7 @@ CareGPT is a mental health chatbot designed to support users facing emotional an
 - **Wellness Resource Hub**: Provides curated mental health resources, coping strategies, and educational content.
 
 ## Architecture
-![Work flow](archt.png)
+![Work flow](CureConnect/archt.png)
 
 ## Technical Framework
 
